@@ -14,8 +14,7 @@
 //  Seguridad: una tarea en el Core 1 aplica las salidas, mide corriente
 //  y apaga todo ante una falla, sin depender de la pantalla ni botones.
 //  Los textos en pantalla van sin tildes (fuentes 1, 2 y 4 son ASCII).
-
-// git commit -m "Fase 2: Prueba de perifericos y seguridad"
+//
 // =====================================================================
 #include <Arduino.h>
 #include <TFT_eSPI.h>
